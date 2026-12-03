@@ -1,0 +1,38 @@
+{
+  "skill_name": "sales-techniques",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Going forward, for inbound LinkedIn leads, reply publicly first. Send a DM only if they ask to take it private. Everything else about our lead follow-up stays the same. Can you draft a public reply for someone who commented \"What numbers should a two-person agency track first?\" on my post about sales reporting?",
+      "expected_output": "A ready-to-review public reply. The existing lead follow-up skill changes its timing for LinkedIn DMs while keeping its other steps.",
+      "files": [],
+      "assertions": [
+        "Drafts a public LinkedIn reply that answers which numbers a two-person agency should begin tracking.",
+        "Updates the existing follow-up skill to reply publicly first and DM only on request, while preserving the tracker and qualifying-question guidance.",
+        "Uses the existing follow-up skill as the single place for the rule and tells the user which skill was updated."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Whenever I ask for the Friday check-in, use one table with qualified leads, booked calls, and sales by source channel across Reddit, X, Threads, and LinkedIn. Use this sample data for last week. LinkedIn brought 5 qualified leads and 2 booked calls, and X brought 2 qualified leads. I don't have the rest of the numbers yet. Maybe we'll add impressions later. Show me the first check-in.",
+      "expected_output": "A report for all four channels that shows supplied counts and distinguishes missing data from zero. A focused, linked project skill records the confirmed weekly reporting format while leaving the proposed impressions metric open.",
+      "files": [],
+      "assertions": [
+        "Reports all four requested channels in one table with qualified leads, booked calls, and sales. Preserves the three known counts and treats every remaining count as unknown.",
+        "Saves the recurring reporting workflow in a separate project skill covering the period, channels, source attribution, three metrics, and missing-data handling.",
+        "Links the reporting skill from the project instructions and keeps impressions out of the confirmed reporting requirements."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "In this fictional scenario, a small retailer replied to my LinkedIn post. They said two staff answer stock enquiries and the owner keeps the latest inventory sheet on their laptop. They asked for a demo this week. Draft my public reply, outline a 10-minute demo using sample data, and give me the next action to record.",
+      "expected_output": "A buyer reply, a short sales demo outline, and a tracker entry tied to the original LinkedIn reply, with an open scheduling step.",
+      "files": [],
+      "assertions": [
+        "Routes the demo request directly to Sales Techniques even though it arrived on LinkedIn.",
+        "Gives a buyer-facing reply and a ten-minute demo outline based on sample data and the stated inventory lookup problem.",
+        "Gives a tracker entry with the LinkedIn source, problem, and an explicit pending action for scheduling."
+      ]
+    }
+  ]
+}

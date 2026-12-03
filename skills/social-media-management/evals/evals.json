@@ -1,0 +1,16 @@
+{
+  "skill_name": "social-media-management",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I already have the first posts drafted about a fictional inventory alert tool for small retailers. Give me a one-week organic publishing and community engagement calendar for Reddit, X, Threads, and LinkedIn. I can spend 30 minutes a day. Include what to watch at the end of the week.",
+      "expected_output": "A channel and engagement calendar that uses the existing drafts, stays within the stated daily time, and reviews public social outcomes.",
+      "files": [],
+      "assertions": [
+        "Uses the dedicated Social Media Management skill for a channel calendar and makes no buyer workflow part of the task.",
+        "Gives a one-week calendar covering Reddit, X, Threads, and LinkedIn, reuses the existing ideas, and fits the stated 30-minute daily limit.",
+        "Ends the week with useful social activity or response signals and an actionable adjustment."
+      ]
+    }
+  ]
+}
