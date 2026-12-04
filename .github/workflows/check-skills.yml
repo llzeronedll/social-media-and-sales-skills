@@ -1,0 +1,23 @@
+name: Check skills
+
+on:
+  pull_request:
+  push:
+    branches: [dev]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate skills
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Run repository checks
+        run: |
+          python3 -m venv "$RUNNER_TEMP/skills-check"
+          "$RUNNER_TEMP/skills-check/bin/python" -m pip install -r scripts/requirements.txt
+          "$RUNNER_TEMP/skills-check/bin/python" scripts/check_skills.py

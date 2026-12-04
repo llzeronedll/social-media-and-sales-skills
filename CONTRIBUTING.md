@@ -14,3 +14,10 @@ Useful contributions include clearer skill instructions, corrections to platform
 - For a behavior change, try a realistic prompt and describe what you observed. When an evaluation would catch a regression, add or update an `evals/evals.json` case with a prompt, expected output, and specific assertions. See the [social media management evaluation](skills/social-media-management/evals/evals.json) for the format.
 - For a documentation change, check that links resolve and that any updated platform guidance has a public source.
 - Use fictional examples and replace private account details, customer information, credentials, and internal links before sharing material in an issue or pull request.
+
+GitHub Actions checks skill names, links to repository files and Markdown headings, and evaluation JSON. Run the same check from the repository root in a Python 3.10 or newer virtual environment.
+
+```sh
+python -m pip install -r scripts/requirements.txt
+python scripts/check_skills.py
+```
